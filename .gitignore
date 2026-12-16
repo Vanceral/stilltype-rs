@@ -1,0 +1,6 @@
+/target
+*.AppImage
+/AppDir
+/linuxdeploy-x86_64.AppImage
+/piper.tgz
+/piper
